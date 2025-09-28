@@ -1,0 +1,38 @@
+.FooterContain {
+  width: 100%;
+  background-color: #fff;       /* Nền trắng */
+  padding: 15px 20px;
+  border-top: 1px solid #dee2e6;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease;
+}
+
+/* Nội dung chữ */
+.FooterContent p {
+  color: #343a40;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Links */
+.FooterLinks {
+  margin-top: 8px;
+}
+
+
+.FooterLinks span{
+  margin: 0 10px;
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.FooterLinks span:hover {
+  color: #0056b3;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,65 @@
+.HeaderContain {
+  width: 100%;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Phần trên: Logo + Menu */
+.HeaderTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.HeaderLogo {
+  display: flex;
+  align-items: center;
+}
+
+.LogoImg {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.LogoName {
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+.HeaderMenu ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.HeaderMenuItem {
+  margin-left: 20px;
+  cursor: pointer;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.HeaderMenuItem:hover {
+  color: #007bff;
+}
+
+/* Phần dưới: HeaderBottom */
+.HeaderBottom {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid gray;
+}
+
+.HeaderBottomText {
+  color: black;
+  font-weight: bold;
+  font-size: 26px;
+}

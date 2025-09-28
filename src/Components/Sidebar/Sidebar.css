@@ -1,0 +1,38 @@
+/* Sidebar */
+.SidebarContain {
+  flex: 2.5;
+  background-color: #fff;
+  color: #343a40;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Sidebar */
+.SidebarContain:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Menu item Sidebar */
+.SidebarMenuItem {
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+  background-color: #f8f9fa;
+  color: #343a40;
+}
+
+/* Hover Menu Item */
+.SidebarMenuItem:hover {
+  background-color: #007bff;
+  color: #fff;
+  border-left: 4px solid #0056b3;
+  transform: translateX(5px);
+}
